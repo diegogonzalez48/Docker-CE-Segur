@@ -1,0 +1,11 @@
+{
+  "live-restore": true,
+  "no-new-privileges": true,
+  "icc": false,
+  "userland-proxy": false,
+  "log-driver": "local",
+  "log-opts": {
+    "max-size": "10m",
+    "max-file": "3"
+  }
+}

@@ -1,0 +1,64 @@
+# Dependabot obre pull requests quan surten versions noves de Zensical, de l'eina d'auditoria o de les actions.
+# Les alertes de seguretat de Dependabot (Settings → Advanced Security) avisen a més de qualsevol vulnerabilitat nova.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
+
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    groups:
+      web:
+        patterns: ["*"]
+
+  - package-ecosystem: pip
+    directory: /.github/audit
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    groups:
+      auditoria:
+        patterns: ["*"]
+
+  # Imatges base dels exemples (Dockerfile i compose.yaml). Es manté la branca (Nginx 1.30 estable, Python 3.14,
+  # PostgreSQL 18): els canvis de branca es fan a mà cada setembre. Si les imatges es fixen amb @sha256:...,
+  # Dependabot obre una PR cada vegada que la mateixa etiqueta rep un digest nou (pedaços de seguretat).
+  - package-ecosystem: docker
+    directories: ["/exemples/01-hola-web", "/exemples/02-app-python"]
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    groups:
+      imatges:
+        patterns: ["*"]
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+
+  - package-ecosystem: docker-compose
+    directory: /exemples/03-compose-segur
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]

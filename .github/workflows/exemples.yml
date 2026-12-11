@@ -1,0 +1,86 @@
+name: Prova els exemples
+
+# Construeix i engega els exemples de la carpeta exemples/ amb les mateixes opcions de seguretat
+# que expliquen els apunts. Si una imatge base canvia i un exemple deixa de funcionar, falla.
+on:
+  push:
+    branches: [main]
+    paths: ["exemples/**", ".github/workflows/exemples.yml"]
+  pull_request:
+    paths: ["exemples/**", ".github/workflows/exemples.yml"]
+  schedule:
+    # El dia 1 de cada mes a les 06:47 UTC (les imatges base s'actualitzen sovint).
+    - cron: "47 6 1 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  exemples:
+    name: Construeix, engega i audita
+    runs-on: ubuntu-26.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Versions
+        run: docker version && docker compose version
+
+      - name: Exemple 01 · construeix i engega la web sense root
+        working-directory: exemples/01-hola-web
+        run: |
+          docker build --pull -t hola-web:ci .
+          docker run -d --name web \
+            --read-only --tmpfs /tmp \
+            --cap-drop ALL --security-opt no-new-privileges:true \
+            --memory 64m --pids-limit 50 \
+            -p 127.0.0.1:8081:8080 hola-web:ci
+          for i in $(seq 1 30); do
+            [ "$(docker inspect -f '{{.State.Health.Status}}' web)" = healthy ] && break
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:8081/ | grep -q "Hola, Docker"
+
+      - name: Exemple 02 · construeix l'app Python
+        working-directory: exemples/02-app-python
+        run: |
+          docker build --pull -t segur-app:1.0 .
+          docker run --rm segur-app:1.0 id -u | grep -qx 10001
+
+      - name: Eina · el semàfor aprova el contenidor segur i suspèn un de dolent
+        working-directory: exemples/eines
+        run: |
+          ./comprova-contenidor.sh web
+          docker run -d --name dolent --user 0 hola-web:ci
+          if ./comprova-contenidor.sh dolent; then
+            echo "::error::El semàfor no ha detectat el contenidor insegur"; exit 1
+          fi
+
+      - name: Exemple 03 · Compose amb proxy, app i base de dades
+        working-directory: exemples/03-compose-segur
+        run: |
+          ./crea-secret.sh
+          docker compose up -d --wait --wait-timeout 180
+          curl -fsS http://127.0.0.1:8080/salut | tee /dev/stderr | grep -q '"db": true'
+          ../eines/comprova-contenidor.sh segur-proxy-1 segur-app-1
+          # La base de dades no ha de ser accessible des del proxy (xarxes separades).
+          docker compose exec -T proxy sh -c 'command -v nc'
+          if docker compose exec -T proxy nc -z -w 3 db 5432; then
+            echo "::error::El proxy arriba a la base de dades"; exit 1
+          fi
+
+      - name: Registres si alguna cosa falla
+        if: failure()
+        run: |
+          docker logs web || true
+          docker compose -f exemples/03-compose-segur/compose.yaml logs || true
+
+      - name: Neteja
+        if: always()
+        run: |
+          docker rm -f web dolent || true
+          docker compose -f exemples/03-compose-segur/compose.yaml down -v || true

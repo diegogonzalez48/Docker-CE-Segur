@@ -1,0 +1,12 @@
+# Què NO s'envia al constructor: secrets, historial de git i brossa.
+.git
+.env
+*.env
+secrets/
+*.key
+*.pem
+__pycache__/
+*.pyc
+.venv/
+Dockerfile
+.dockerignore

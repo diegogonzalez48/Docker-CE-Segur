@@ -1,0 +1,76 @@
+site_name: Docker CE segur
+site_description: Aprèn Docker CE pas a pas, amb exemples i seguretat des del primer dia (Ubuntu 26.04 LTS i AlmaLinux 10)
+site_author: Diego González
+site_url: https://diegogonzalez48.github.io/Docker-CE-Segur/
+repo_url: https://github.com/diegogonzalez48/Docker-CE-Segur
+repo_name: Docker-CE-Segur
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: material
+  language: ca
+  # Fonts del sistema: el navegador no contacta amb Google Fonts.
+  font: false
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: blue
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Mode fosc
+    - scheme: slate
+      primary: blue
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clar
+nav:
+  - Inici: index.md
+  - "1 · Primeres passes":
+      - "L0 · Què és Docker?": l00-que-es.md
+      - "L1 · Instal·lació segura": l01-installacio.md
+      - "L2 · Els primers contenidors": l02-primers-contenidors.md
+  - "2 · Construir":
+      - "L3 · Imatges i registres": l03-imatges.md
+      - "L4 · El Dockerfile": l04-dockerfile.md
+      - "L5 · Dades: volums i muntatges": l05-dades.md
+      - "L6 · Xarxes i ports": l06-xarxes.md
+      - "L7 · Docker Compose": l07-compose.md
+  - "3 · Ciberseguretat":
+      - "L8 · Contenidors blindats": l08-contenidors-segurs.md
+      - "L9 · Un dimoni segur (i rootless)": l09-dimoni-segur.md
+      - "L10 · Cadena de subministrament": l10-cadena-subministrament.md
+      - "L11 · Auditoria i monitoratge": l11-auditoria.md
+  - "4 · Practica":
+      - "Reptes": reptes.md
+      - "Full de referència": xuleta.md
+  - Bibliografia oficial: bibliografia.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
