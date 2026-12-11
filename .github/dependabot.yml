@@ -60,5 +60,6 @@ updates:
     cooldown:
       default-days: 7
     ignore:
+      - dependency-name: "segur-app" # imatge construïda localment, no és a cap registre
       - dependency-name: "*"
         update-types: ["version-update:semver-major", "version-update:semver-minor"]
