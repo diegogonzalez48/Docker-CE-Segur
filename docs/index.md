@@ -63,3 +63,6 @@ Quan les ordres canvien entre sistemes, hi ha pestanyes **Ubuntu 26.04** / **Alm
     Els fitxers d'exemple (Dockerfile, `compose.yaml`, `daemon.json` i l'script de comprovació) són a la
     carpeta [`exemples/`](https://github.com/diegogonzalez48/Docker-CE-Segur/tree/main/exemples) i
     es proven automàticament a GitHub cada mes.
+
+!!! note "Llicència i autoria"
+    Material docent de Diego González (curs 2026-27), amb llicència [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca). Les marques són dels seus propietaris.
