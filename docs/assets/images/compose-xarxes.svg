@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">La base de dades no ha de poder sortir ni ser vista</title>
+<desc id="d">El navegador arriba al proxy només per 127.0.0.1:8080. El proxy i l&#x27;aplicació comparteixen la xarxa frontal. L&#x27;aplicació i la base de dades comparteixen la xarxa interna, que no té sortida.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker><marker id="f0b57a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b57a4"/></marker></defs>
+<rect x="1" y="1" width="798" height="418" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">La base de dades no ha de poder sortir ni ser vista</text>
+<rect x="180" y="66" width="360" height="210" rx="12" fill="#e0f2f0" stroke="#00695c" stroke-width="1.6"/>
+<text x="194" y="89" font-size="15" fill="#00695c" text-anchor="start" font-weight="700">xarxa «frontal»</text>
+<rect x="420" y="96" width="352" height="210" rx="12" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="758" y="119" font-size="15" fill="#a34700" text-anchor="end" font-weight="700">xarxa «interna» · sense sortida</text>
+<rect x="54" y="163" width="40" height="27" rx="3" fill="#0b57a4"/><rect x="58" y="167" width="32" height="19" fill="#fff"/><path d="M70 190h8v5h7v4h-22v-4h7z" fill="#0b57a4"/>
+<text x="74" y="224" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">Navegador</text>
+<polyline points="108,180 218,180" fill="none" stroke="#0b57a4" stroke-width="3" stroke-linejoin="round" marker-end="url(#f0b57a4)"/>
+<text x="92" y="142" font-size="13" fill="#0b57a4" text-anchor="middle" font-weight="600" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">127.0.0.1:8080</text>
+<rect x="222.0" y="142.0" width="136" height="76" rx="9" fill="#00695c" stroke="#00695c" stroke-width="1.8"/>
+<text x="290" y="176.25" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">proxy</text>
+<text x="290" y="195.25" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="400">Nginx</text>
+<rect x="428.0" y="152.0" width="104" height="76" rx="9" fill="#6a3d9a" stroke="#6a3d9a" stroke-width="1.8"/>
+<text x="480" y="186.25" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">app</text>
+<text x="480" y="205.25" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="400">Python</text>
+<path d="M628.0 166.0v48.0a48.0 8 0 0 0 96 0v-48.0" fill="#fdeedd" stroke="#a34700" stroke-width="2"/><ellipse cx="676" cy="166.0" rx="48.0" ry="8" fill="#ffffff" stroke="#a34700" stroke-width="2"/>
+<text x="676" y="246" font-size="15" fill="#17313a" text-anchor="middle" font-weight="700">db</text>
+<text x="676" y="265" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">PostgreSQL 18</text>
+<polyline points="360,180 426,184" fill="none" stroke="#17313a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="534,190 624,190" fill="none" stroke="#17313a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="290,220 290,290 600,290" fill="none" stroke="#b3261e" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="600" cy="290" r="13" fill="#b3261e"/><path d="M595 285l10 10m0-10l-10 10" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<rect x="28" y="322" width="744" height="84" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="346" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">El proxy no pot parlar amb la base: no comparteixen cap xarxa.</text>
+<text x="44" y="368" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Publicar com a «8080:80», sense adreça, obre el port a tota l&#x27;aula. Amb 127.0.0.1, només a tu.</text>
+<text x="44" y="390" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">La base no publica cap port: l&#x27;aplicació la troba pel nom, «db».</text>
+</svg>

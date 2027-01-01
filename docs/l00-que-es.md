@@ -21,18 +21,7 @@ contenidor, els seus canvis desapareixen (si no els has guardat en un **volum**,
 
 ## Contenidor o màquina virtual?
 
-```text
-   MÀQUINES VIRTUALS                         CONTENIDORS
-┌──────────┐┌──────────┐            ┌──────────┐┌──────────┐┌──────────┐
-│  App A   ││  App B   │            │  App A   ││  App B   ││  App C   │
-│ Llibr.   ││ Llibr.   │            │ Llibr.   ││ Llibr.   ││ Llibr.   │
-│ SO sencer││ SO sencer│            └──────────┘└──────────┘└──────────┘
-│ (nucli)  ││ (nucli)  │            ┌──────────────────────────────────┐
-└──────────┘└──────────┘            │   Docker Engine (dockerd)        │
-┌──────────────────────┐            ├──────────────────────────────────┤
-│ Hipervisor (Proxmox) │            │   SO amfitrió: UN SOL NUCLI      │
-└──────────────────────┘            └──────────────────────────────────┘
-```
+[![Cada màquina virtual té el seu nucli; els contenidors en comparteixen un](assets/images/vm-o-contenidor.svg){ width="800" loading=lazy }](assets/images/vm-o-contenidor.svg)
 
 | | Màquina virtual | Contenidor |
 | --- | --- | --- |

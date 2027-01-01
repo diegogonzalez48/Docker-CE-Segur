@@ -74,4 +74,6 @@ pip-compile --generate-hashes --strip-extras --allow-unsafe -o .github/audit/req
 
 Autor: Diego González Domínguez.
 
+Els dibuixos són a `docs/assets/images/` i es generen amb `python3 eines/dibuixos/genera.py` (només biblioteca estàndard). No es retoquen a mà.
+
 Contingut: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).

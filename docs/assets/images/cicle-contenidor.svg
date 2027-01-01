@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">La vida d&#x27;un contenidor</title>
+<desc id="d">D&#x27;una imatge se&#x27;n crea un contenidor, s&#x27;engega, s&#x27;atura, es pot tornar a engegar i s&#x27;esborra. Docker run crea i engega alhora. En esborrar-lo es perden els canvis que no eren en un volum.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker><marker id="f00695c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#00695c"/></marker><marker id="fa34700" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a34700"/></marker><marker id="f6a3d9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6a3d9a"/></marker><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="398" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">La vida d&#x27;un contenidor</text>
+<rect x="30.0" y="97.0" width="140" height="66" rx="9" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.8"/>
+<text x="100" y="126.25" font-size="15" fill="#6a3d9a" text-anchor="middle" font-weight="700">Imatge</text>
+<text x="100" y="145.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">només lectura</text>
+<rect x="265.0" y="97.0" width="130" height="66" rx="9" fill="#f1f5f6" stroke="#48606a" stroke-width="1.8"/>
+<text x="330" y="135.25" font-size="15" fill="#48606a" text-anchor="middle" font-weight="700">Creat</text>
+<rect x="495.0" y="97.0" width="150" height="66" rx="9" fill="#00695c" stroke="#00695c" stroke-width="1.8"/>
+<text x="570" y="135.25" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">En marxa</text>
+<rect x="495.0" y="230.0" width="150" height="60" rx="9" fill="#fdeedd" stroke="#a34700" stroke-width="1.8"/>
+<text x="570" y="256.25" font-size="15" fill="#a34700" text-anchor="middle" font-weight="700">Aturat</text>
+<text x="570" y="275.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">els canvis hi són</text>
+<rect x="205.0" y="230.0" width="190" height="60" rx="9" fill="#b3261e" stroke="#b3261e" stroke-width="1.8"/>
+<text x="300" y="256.25" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Esborrat</text>
+<text x="300" y="275.25" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="400">els canvis, també</text>
+<polyline points="172,130 262,130" fill="none" stroke="#17313a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<text x="217" y="120" font-size="13" fill="#17313a" text-anchor="middle" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">create</text>
+<polyline points="397,130 492,130" fill="none" stroke="#17313a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<text x="445" y="120" font-size="13" fill="#17313a" text-anchor="middle" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">start</text>
+<polyline points="550,165 550,228" fill="none" stroke="#a34700" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#fa34700)"/>
+<text x="540" y="202" font-size="13" fill="#a34700" text-anchor="end" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">stop</text>
+<polyline points="600,228 600,165" fill="none" stroke="#00695c" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f00695c)"/>
+<text x="612" y="202" font-size="13" fill="#00695c" text-anchor="start" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">start</text>
+<polyline points="493,260 398,260" fill="none" stroke="#b3261e" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#fb3261e)"/>
+<text x="446" y="250" font-size="13" fill="#b3261e" text-anchor="middle" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">rm</text>
+<polyline points="100,95 100,74 570,74 570,95" fill="none" stroke="#6a3d9a" stroke-width="2.8" stroke-linejoin="round" marker-end="url(#f6a3d9a)"/>
+<rect x="218.0" y="62.95" width="234" height="22.099999999999998" rx="6" fill="#ffffff" stroke="#6a3d9a" stroke-width="1.2"/>
+<text x="335" y="78.55" font-size="13" fill="#6a3d9a" text-anchor="middle" font-weight="600" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">docker run = create + start</text>
+<rect x="28" y="310" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="334" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">El que ha de sobreviure va en un volum. La resta ha de poder desaparèixer sense pena.</text>
+<text x="44" y="356" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">De la mateixa imatge en surten tants contenidors com vulguis, i cadascun té els seus canvis.</text>
+</svg>

@@ -8,12 +8,7 @@
 
 ## Els tres tipus
 
-```text
- Amfitrió                                          Contenidor
- /var/lib/docker/volumes/dades/_data  ── volum ──►  /var/lib/postgresql
- /home/alumne/web (carpeta teva)      ── bind  ──►  /usr/share/nginx/html  (ro)
- (memòria RAM)                        ── tmpfs ──►  /tmp
-```
+[![Volum, bind i tmpfs: on són a l'amfitrió, on al contenidor i què queda](assets/images/on-viuen-les-dades.svg){ width="800" loading=lazy }](assets/images/on-viuen-les-dades.svg)
 
 | Tipus | Qui el gestiona | Ús típic | Sintaxi |
 | --- | --- | --- | --- |
