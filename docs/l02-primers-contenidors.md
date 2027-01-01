@@ -7,17 +7,7 @@
 
 ## El cicle de vida d'un contenidor
 
-```text
-             docker create            docker start
-  imatge ──────────────────► creat ─────────────────► en marxa ◄──┐
-                                                          │       │ docker start /
-                                         docker stop      │       │ docker restart
-                                                          ▼       │
-                                                        aturat ───┘
-                                                          │
-                                                docker rm ▼
-                                                      esborrat
-```
+[![Imatge, creat, en marxa, aturat i esborrat, amb l'ordre de cada pas](assets/images/cicle-contenidor.svg){ width="800" loading=lazy }](assets/images/cicle-contenidor.svg)
 
 `docker run` = `docker create` + `docker start`, tot d'una.
 

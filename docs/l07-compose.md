@@ -53,12 +53,7 @@
 
 Fitxers a [`exemples/03-compose-segur`](https://github.com/diegogonzalez48/Docker-CE-Segur/tree/main/exemples/03-compose-segur).
 
-```text
- navegador ──► proxy (Nginx, 127.0.0.1:8080)
-                 │  xarxa "frontal"
-                 ▼
-                app (Python) ──── xarxa "interna" (sense sortida) ────► db (PostgreSQL 18)
-```
+[![El proxy i l'aplicació comparteixen la xarxa frontal; l'aplicació i la base, la interna](assets/images/compose-xarxes.svg){ width="800" loading=lazy }](assets/images/compose-xarxes.svg)
 
 ```yaml title="compose.yaml (resum)"
 name: segur

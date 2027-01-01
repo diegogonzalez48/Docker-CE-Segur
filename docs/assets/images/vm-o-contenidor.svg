@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">La diferència és el nucli</title>
+<desc id="d">Cada màquina virtual porta el seu sistema operatiu sencer, amb nucli propi, damunt d&#x27;un hipervisor. Els contenidors porten només l&#x27;aplicació i les llibreries i comparteixen el nucli de l&#x27;amfitrió.</desc>
+<defs></defs>
+<rect x="1" y="1" width="798" height="438" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">La diferència és el nucli</text>
+<text x="203" y="76" font-size="16" fill="#0b57a4" text-anchor="middle" font-weight="700">Màquines virtuals</text>
+<text x="597" y="76" font-size="16" fill="#00695c" text-anchor="middle" font-weight="700">Contenidors</text>
+<rect x="28" y="90" width="170" height="32" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="113.0" y="111.0" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">Aplicació</text>
+<rect x="28" y="126" width="170" height="32" rx="6" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="113.0" y="147.0" font-size="14" fill="#48606a" text-anchor="middle" font-weight="700">Llibreries</text>
+<rect x="28" y="162" width="170" height="32" rx="6" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="113.0" y="183.0" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">Sistema operatiu</text>
+<rect x="28" y="198" width="170" height="36" rx="6" fill="#b3261e" stroke="#b3261e" stroke-width="1.6"/>
+<text x="113.0" y="221.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">NUCLI propi</text>
+<rect x="208" y="90" width="170" height="32" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="293.0" y="111.0" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">Aplicació</text>
+<rect x="208" y="126" width="170" height="32" rx="6" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="293.0" y="147.0" font-size="14" fill="#48606a" text-anchor="middle" font-weight="700">Llibreries</text>
+<rect x="208" y="162" width="170" height="32" rx="6" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.6"/>
+<text x="293.0" y="183.0" font-size="14" fill="#0b57a4" text-anchor="middle" font-weight="700">Sistema operatiu</text>
+<rect x="208" y="198" width="170" height="36" rx="6" fill="#b3261e" stroke="#b3261e" stroke-width="1.6"/>
+<text x="293.0" y="221.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">NUCLI propi</text>
+<rect x="28" y="244" width="350" height="34" rx="6" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="203.0" y="266.0" font-size="14" fill="#6a3d9a" text-anchor="middle" font-weight="700">Hipervisor (Proxmox)</text>
+<rect x="28" y="284" width="350" height="34" rx="6" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="203.0" y="306.0" font-size="14" fill="#48606a" text-anchor="middle" font-weight="700">Maquinari</text>
+<rect x="422" y="126" width="112" height="32" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="478.0" y="147.0" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">Aplicació</text>
+<rect x="422" y="162" width="112" height="32" rx="6" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="478.0" y="183.0" font-size="14" fill="#48606a" text-anchor="middle" font-weight="700">Llibreries</text>
+<rect x="540" y="126" width="112" height="32" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="596.0" y="147.0" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">Aplicació</text>
+<rect x="540" y="162" width="112" height="32" rx="6" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="596.0" y="183.0" font-size="14" fill="#48606a" text-anchor="middle" font-weight="700">Llibreries</text>
+<rect x="658" y="126" width="112" height="32" rx="6" fill="#fdeedd" stroke="#a34700" stroke-width="1.6"/>
+<text x="714.0" y="147.0" font-size="14" fill="#a34700" text-anchor="middle" font-weight="700">Aplicació</text>
+<rect x="658" y="162" width="112" height="32" rx="6" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="714.0" y="183.0" font-size="14" fill="#48606a" text-anchor="middle" font-weight="700">Llibreries</text>
+<rect x="422" y="204" width="350" height="34" rx="6" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="597.0" y="226.0" font-size="14" fill="#6a3d9a" text-anchor="middle" font-weight="700">Docker Engine</text>
+<rect x="422" y="244" width="350" height="34" rx="6" fill="#b3261e" stroke="#b3261e" stroke-width="1.6"/>
+<text x="597.0" y="266.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">UN SOL NUCLI, compartit</text>
+<rect x="422" y="284" width="350" height="34" rx="6" fill="#f1f5f6" stroke="#48606a" stroke-width="1.6"/>
+<text x="597.0" y="306.0" font-size="14" fill="#48606a" text-anchor="middle" font-weight="700">Maquinari</text>
+<rect x="28" y="334" width="744" height="84" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="358" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Per això un contenidor arrenca en un moment i ocupa poc.</text>
+<text x="44" y="380" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">I per això aïlla menys: una fallada del nucli afecta tots els contenidors i l&#x27;amfitrió.</text>
+<text x="44" y="402" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Programes de qui no et refies del tot: en una màquina virtual.</text>
+</svg>
